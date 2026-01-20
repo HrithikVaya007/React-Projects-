@@ -1,12 +1,13 @@
-import Cal from "./cal";
-import "./App.css";
+import ColorPicker from "./ColorPicker";
 
-function App() {
-  return (
-    <div>
-      <Cal />
-    </div>
+function  App(){
+  return(
+    
+<>
+
+<ColorPicker/>
+</>
   );
-}
 
-export default App;
+}
+export default App
